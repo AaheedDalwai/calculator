@@ -1,0 +1,57 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    margin: 50px;
+    width: 400px;
+    height: 500px;
+}
+
+.row {
+    width: 400px;
+    display: flex;
+}
+
+button {
+    width: 100px;
+    height: 100px;
+    flex: 1;
+    text-align: center;
+    font-size: 50px;
+}
+
+#clear {
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    padding: 0px;
+}
+
+#equals {
+    background-color: blue;
+    color: white;
+}
+
+#lastrow {
+    justify-content: right;
+}
+
+#display {
+    background-color: lightgrey;
+    height: 100px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    flex: 2;
+    font-size: 36px;
+    justify-content: right;
+}
+
+#backspace {
+    font-size: 18px;
+    background-color: crimson;
+    color: white;
+}
