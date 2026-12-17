@@ -117,7 +117,7 @@ decimalPoint.addEventListener("click", pointClickEvent => {
         num1 += '.';
         display.textContent = resultDisplay;
     }
-    else if (!pointInNum2) {
+    if (operator && !pointInNum2) {
         pointInNum2 = true;
         resultDisplay += '.';
         num2 += '.';
@@ -165,5 +165,8 @@ body.addEventListener("keyup", keyUpEvent => {
     }
     if (key === 'Backspace') {
         backspace.dispatchEvent(clickEvent);
+    }
+    if (key === '.') {
+        decimalPoint.dispatchEvent(clickEvent);
     }
 })
