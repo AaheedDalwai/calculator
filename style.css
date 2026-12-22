@@ -5,15 +5,19 @@ body {
 }
 
 #container {
+    display: flex;
+    flex-direction: column;
     margin: 50px;
     background-color: darkgrey;
     border-radius: 16px;
     padding: 16px;
+    align-items: center;
 }
 
 .row {
     width: 400px;
     display: flex;
+    justify-content: center;
 }
 
 button {
@@ -40,7 +44,8 @@ button {
 
 #display {
     background-color: lightgrey;
-    height: 100px;
+    min-height: 100px;
+    min-width: 400px;
     display: flex;
     align-items: center;
     flex: 2;
