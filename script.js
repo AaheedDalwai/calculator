@@ -163,10 +163,13 @@ body.addEventListener("keyup", keyUpEvent => {
     if (key === '=' || key === 'Enter') {
         equals.dispatchEvent(clickEvent);
     }
-    if (key === 'Backspace') {
-        backspace.dispatchEvent(clickEvent);
-    }
     if (key === '.') {
         decimalPoint.dispatchEvent(clickEvent);
     }
 })
+
+body.addEventListener("keydown", keyDownEvent => {
+    if (keyDownEvent.key === 'Backspace') {
+        backspace.dispatchEvent(clickEvent);
+    }
+});
